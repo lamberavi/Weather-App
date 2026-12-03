@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-container-lowest":"#ffffff","background":"#f9f9ff","on-tertiary":"#ffffff","inverse-on-surface":"#ecf1ff","on-tertiary-container":"#ff7c48","primary-fixed":"#d0e4ff","surface":"#f9f9ff","on-primary-container":"#7fa6d0","on-background":"#111c2d","outline-variant":"#c2c7cf","on-tertiary-fixed-variant":"#802a00","error":"#ba1a1a","surface-bright":"#f9f9ff","primary-fixed-dim":"#a3caf6","secondary-fixed-dim":"#b1c8ee","outline":"#73777f","secondary":"#495f81","surface-container":"#e7eeff","on-secondary":"#ffffff","primary":"#002541","secondary-container":"#c2d8ff","on-primary-fixed":"#001d35","surface-container-highest":"#d8e3fb","on-surface":"#111c2d","on-primary-fixed-variant":"#1f496f","on-tertiary-fixed":"#380d00","inverse-primary":"#a3caf6","on-secondary-fixed-variant":"#314868","on-secondary-fixed":"#011c3a","surface-variant":"#d8e3fb","surface-container-high":"#dee8ff","tertiary-fixed":"#ffdbcf","on-error":"#ffffff","inverse-surface":"#263143","on-surface-variant":"#42474e","tertiary":"#451200","surface-dim":"#cfdaf2","on-secondary-container":"#485e7f","tertiary-fixed-dim":"#ffb59a","tertiary-container":"#692000","on-error-container":"#93000a","primary-container":"#0b3b60","surface-tint":"#3a6188","surface-container-low":"#f0f3ff","error-container":"#ffdad6"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xl":"2rem","gutter":"1rem","margin":"1rem","space-lg":"1.25rem","space-sm":"0.5rem","space-xs":"0.25rem","space-md":"0.75rem"},"fontFamily":{"body-sm":["Inter"],"data-metric":["Inter"],"headline-md":["Plus Jakarta Sans"],"body-md":["Inter"],"headline-lg":["Plus Jakarta Sans"],"body-lg":["Inter"],"display-weather":["Plus Jakarta Sans"],"display-weather-mobile":["Plus Jakarta Sans"],"label-md":["Inter"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"label-sm":["Inter"]},"fontSize":{"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"data-metric":["20px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-md":["22px",{"lineHeight":"28px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-lg":["32px",{"lineHeight":"38px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"display-weather":["56px",{"lineHeight":"60px","letterSpacing":"-0.03em","fontWeight":"700"}],"display-weather-mobile":["44px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"600"}],"headline-lg-mobile":["26px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.06em","fontWeight":"600"}]}}}}</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low z-50 flex flex-col shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="p-space-lg flex items-center gap-space-md"><div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center text-on-primary font-headline-md text-headline-md font-bold"><span class="material-symbols-outlined text-[24px]">cyclone</span></div><div><div class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">MAUSAM HUB</div><div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">MoES • IMD Govt of India</div></div></div><div class="px-space-md py-space-xs mx-space-md mb-space-sm rounded-lg bg-surface-container flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-error"></span><span class="font-label-sm text-label-sm text-on-surface font-semibold">RADAR NET: ACTIVE</span></div><span class="font-label-sm text-label-sm text-secondary font-medium">37 DWRs</span></div><nav class="flex-1 px-space-md flex flex-col gap-space-xs overflow-y-auto" data-active-classes="bg-primary text-on-primary font-semibold"><a aria-current="page" class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg transition-all bg-primary text-on-primary font-semibold" data-path="executive-dashboard" href="#"><span class="material-symbols-outlined text-[20px]">space_dashboard</span><span>Executive Dashboard</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-md text-body-md" data-path="health-aqi-biomet" href="#"><span class="material-symbols-outlined text-[20px]">air</span><span>Health, AQI &amp; Biomet</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-md text-body-md" data-path="marine-coastal-incois" href="#"><span class="material-symbols-outlined text-[20px]">tsunami</span><span>Marine &amp; Coastal (INCOIS)</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-md text-body-md" data-path="agromet-krishi-advisory" href="#"><span class="material-symbols-outlined text-[20px]">agriculture</span><span>Agromet &amp; Krishi</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-md text-body-md" data-path="travel-radar-events" href="#"><span class="material-symbols-outlined text-[20px]">radar</span><span>Travel &amp; Doppler Radar</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-md text-body-md" data-path="persona-alert-settings" href="#"><span class="material-symbols-outlined text-[20px]">tune</span><span>Persona &amp; Alerts</span></a></nav><div class="p-space-md bg-surface-container-lowest m-space-md rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center justify-between mb-space-xs"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase">National Telemetry</span><span class="font-label-sm text-label-sm text-secondary font-semibold">SYNC 100%</span></div><div class="font-body-sm text-body-sm text-on-surface">INSAT-3DR / 3DS Uplink Nominal</div><div class="mt-space-xs font-label-sm text-label-sm text-outline">Station Latency: 420ms</div></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-20 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex flex-col justify-between"><div class="h-12 w-full px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md flex-1 max-w-xl"><div class="relative w-full"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span><input class="w-full pl-9 pr-4 py-1.5 bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest" placeholder="Search district, pin code, agro zone, coastal basin..." type="text"/></div><button class="flex items-center gap-space-xs px-space-md py-1.5 rounded-lg bg-surface-container text-on-surface font-body-sm text-body-sm hover:bg-surface-container-high transition-colors whitespace-nowrap"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span><span>New Delhi (Safdarjung)</span><span class="material-symbols-outlined text-[16px]">expand_more</span></button></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm"><span class="material-symbols-outlined text-[14px]">badge</span><span>Persona: Urban Executive</span></div><div class="flex items-center rounded-lg bg-surface-container-low p-0.5"><button class="px-2 py-0.5 rounded font-label-sm text-label-sm bg-primary text-on-primary font-bold">EN</button><button class="px-2 py-0.5 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface font-medium">hi</button></div><button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface"><span class="material-symbols-outlined text-[20px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div><div class="h-8 bg-error-container w-full px-space-lg flex items-center justify-between overflow-hidden"><div class="flex items-center gap-space-sm overflow-hidden"><span class="px-1.5 py-0.5 rounded bg-error text-on-error font-label-sm text-label-sm uppercase font-bold tracking-wider">NOWCAST ALERT</span><span class="font-body-sm text-body-sm text-on-error-container truncate font-medium">Thunderstorm with squall (winds 50-60 km/h) likely over Delhi-NCR, Rohtak, Gurugram during next 2 hours. Severe convective cells tracked.</span></div><div class="flex items-center gap-space-xs font-label-sm text-label-sm text-on-error-container whitespace-nowrap font-semibold"><span class="material-symbols-outlined text-[16px]">sensors</span><span>DWR Palam: Severe Sweep</span></div></div></header><main class="w-full pt-20 px-space-lg pb-space-xl bg-background flex-1"><div class="flex flex-col w-full gap-space-lg">
+<!-- TOP NOWCAST SYNOPTIC HERO BANNER -->
+<section class="w-full bg-surface-container-lowest rounded-xl shadow-sm p-space-md flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-space-xs px-2.5 py-1 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md uppercase tracking-wider">
+<span class="w-2 h-2 rounded-full bg-tertiary-container animate-pulse"></span>
+<span>IMD Watch: Convective cell (Yellow Level)</span>
+</div>
+<div class="font-body-md text-body-md text-on-surface flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">Safdarjung • Palam Corridor</span>
+<span class="text-outline">|</span>
+<span class="text-secondary font-medium">Valid until 18:30 IST (1h 14m remaining)</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="hidden xl:flex items-center gap-space-xs font-label-sm text-label-sm text-secondary bg-surface-container-low px-space-md py-1 rounded-lg">
+<span class="material-symbols-outlined text-[16px] text-tertiary">bolt</span>
+<span>DAMINI SENSOR: 14 STRIKES/15MIN (SW GURUGRAM)</span>
+</div>
+<button class="flex items-center gap-space-xs px-space-md py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md transition-colors" id="toggle-bulletin-btn">
+<span>Synoptic Bulletin Details</span>
+<span class="material-symbols-outlined text-[18px] transition-transform" id="bulletin-chevron">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Collapsible Synoptic Bulletin details -->
+<div class="hidden pt-space-xs text-body-sm text-body-sm text-on-surface-variant bg-surface-container-low rounded-lg p-space-md" id="synoptic-bulletin-drawer">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-space-md">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-outline">Phenomenon</span>
+<span class="font-headline-sm text-headline-sm text-primary">Gust Front • Light Thunder</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-outline">Peak Gust Forecast</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">42 – 54 km/h (NW Azimuth)</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-outline">DWR Echo Cloud Top</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">8.4 km (Reflectivity 42 dBZ)</span>
+</div>
+<div class="flex flex-col justify-center">
+<a class="inline-flex items-center gap-space-xs text-primary font-label-md text-label-md hover:underline" href="#">
+<span class="material-symbols-outlined text-[16px]">file_download</span>
+<span>Download Form 14-B (PDF, 340 KB)</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- 3-COLUMN EXECUTIVE DATA GRID -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg w-full">
+<!-- ==================== LEFT COLUMN: TELEMETRY & DOPPLER RADAR (4 COLS) ==================== -->
+<section class="lg:col-span-4 flex flex-col gap-space-lg min-w-0">
+<!-- Surface AWS Observation Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md relative overflow-hidden">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary-container"></span>
+<span class="font-label-sm text-label-sm uppercase text-secondary tracking-wider font-semibold">AWS Station #DEL-401</span>
+</div>
+<span class="font-headline-md text-headline-md text-primary font-bold">New Delhi (Safdarjung)</span>
+<span class="font-body-sm text-body-sm text-outline">Lat 28.58°N, Lon 77.20°E • Elev 216m</span>
+</div>
+<span class="material-symbols-outlined text-[36px] text-surface-tint">partly_cloudy_day</span>
+</div>
+<!-- Big Display Metric -->
+<div class="flex items-baseline justify-between mt-space-xs">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-display-weather text-display-weather text-primary">31</span>
+<span class="font-headline-lg text-headline-lg text-secondary">°C</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Feels Like</span>
+<span class="font-data-metric text-data-metric text-on-surface">34.2°C</span>
+<span class="font-label-sm text-label-sm text-error font-medium flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[12px]">arrow_upward</span>+1.8°C above normal
+            </span>
+</div>
+</div>
+<!-- Sensor Matrix Cells (No borders, pure tonal surfaces) -->
+<div class="grid grid-cols-2 gap-space-sm mt-space-xs">
+<div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-outline">Barometric QNH</span>
+<div class="flex items-baseline justify-between mt-0.5">
+<span class="font-data-metric text-data-metric text-on-surface">1008.4</span>
+<span class="font-label-sm text-label-sm text-secondary">hPa</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Steady • −0.2/3h</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-outline">Relative Humidity</span>
+<div class="flex items-baseline justify-between mt-0.5">
+<span class="font-data-metric text-data-metric text-on-surface">58%</span>
+<span class="font-label-sm text-label-sm text-secondary">Td 22.0°C</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Moist advection</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-outline">Wind Vector</span>
+<div class="flex items-baseline justify-between mt-0.5">
+<span class="font-data-metric text-data-metric text-on-surface">18 km/h</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold">NW 315°</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-semibold">Gusting 28 km/h</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-outline">Visibility (MOR)</span>
+<div class="flex items-baseline justify-between mt-0.5">
+<span class="font-data-metric text-data-metric text-on-surface">3500</span>
+<span class="font-label-sm text-label-sm text-secondary">meters</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Haze / Dust aloft</span>
+</div>
+</div>
+</div>
+<!-- Doppler Radar Module: Palam DWR 250km Interactive Box -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[20px] text-primary">radar</span>
+<span class="font-headline-sm text-headline-sm text-primary">IMD Doppler Radar: Palam</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold">MAX-Z (250km)</span>
+</div>
+<!-- Radar Canvas Simulation with Reflectivity Overlays -->
+<div class="relative w-full h-64 rounded-lg bg-surface-container-highest overflow-hidden flex flex-col justify-between p-space-sm" data-alt="High resolution Doppler weather radar display of Indian subcontinent capital region Delhi NCR showing color-coded convective storm cells in yellow orange and crimson dBZ intensity levels with range rings and telemetry data overlay" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAJUzmpZuLstNPYIVHniVo5-dqhu0XnwpoEweSdquZvZd2NWL0uq1vHfwTmzpU_TK8n-iaNEA7UqTuq4EyhfeA7b9DqhjlwCGIwq6jFktlaYzYoOLOKVHfF6k68ZIdTQTtqkR2a_TVUY1aBGu1F8RzRmaW92NrMhjltLxH9ikTeAWyb2Ms5cfXrCmaOIvJgCP3aVZwNqVHXlnYiAOtXYlWz4NPuh9pHxtqVKcdq9IE')">
+<!-- Glassmorphic Map Control Header -->
+<div class="relative z-10 flex items-center justify-between bg-surface/90 backdrop-blur-md px- space-sm py-1 rounded-lg">
+<div class="flex items-center gap-space-xs text-on-surface font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-error animate-ping"></span>
+<span>17:15 IST • Cell Drift: ENE @ 22 km/h</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Elev: 0.5° Beam</span>
+</div>
+<!-- Radar Scan Lines Center Graphic -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-30">
+<svg class="w-full h-full text-primary" viewbox="0 0 200 200">
+<circle cx="100" cy="100" fill="none" r="30" stroke="currentColor" stroke-dasharray="2,2" stroke-width="0.5"></circle>
+<circle cx="100" cy="100" fill="none" r="60" stroke="currentColor" stroke-width="0.5"></circle>
+<circle cx="100" cy="100" fill="none" r="90" stroke="currentColor" stroke-dasharray="3,3" stroke-width="0.5"></circle>
+<line stroke="currentColor" stroke-width="0.5" x1="100" x2="100" y1="10" y2="190"></line>
+<line stroke="currentColor" stroke-width="0.5" x1="10" x2="190" y1="100" y2="100"></line>
+</svg>
+</div>
+<!-- Radar Legend & Loop Scrubber -->
+<div class="relative z-10 flex flex-col gap-1 bg-surface/90 backdrop-blur-md p-space-xs rounded-lg">
+<!-- Reflectivity dBZ strip -->
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant px-1">
+<span>5 dBZ</span>
+<span>25</span>
+<span>40</span>
+<span>55</span>
+<span>65+ dBZ</span>
+</div>
+<div class="h-2 w-full rounded-full bg-gradient-to-r from-blue-300 via-green-400 via-yellow-400 via-orange-500 to-red-600"></div>
+</div>
+</div>
+<!-- Scrubber Control Interface -->
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex items-center gap-space-xs">
+<button class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">play_arrow</span>
+</button>
+<span class="font-label-sm text-label-sm text-secondary font-medium">90m Loop • 6 Frames</span>
+</div>
+<div class="flex items-center gap-space-sm font-label-sm text-label-sm text-on-surface">
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-error"></span>Lightning</span>
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-primary"></span>AWS</span>
+</div>
+</div>
+</div>
+<!-- 24-Hour Meteogram Forecast -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">24h Meteogram Outlook</span>
+<span class="font-label-sm text-label-sm text-secondary">Hourly IMD WRF 3km</span>
+</div>
+<div class="flex items-center gap-space-sm overflow-x-auto pb-space-xs scrollbar-none">
+<!-- Hour 1 -->
+<div class="flex flex-col items-center bg-surface-container-low p-space-sm rounded-lg min-w-[64px] flex-shrink-0">
+<span class="font-label-sm text-label-sm text-outline">18:00</span>
+<span class="material-symbols-outlined text-[20px] text-tertiary my-1">thunderstorm</span>
+<span class="font-label-md text-label-md text-primary font-bold">29°</span>
+<span class="font-label-sm text-label-sm text-primary mt-1">70%</span>
+</div>
+<!-- Hour 2 -->
+<div class="flex flex-col items-center bg-surface-container-low p-space-sm rounded-lg min-w-[64px] flex-shrink-0">
+<span class="font-label-sm text-label-sm text-outline">19:00</span>
+<span class="material-symbols-outlined text-[20px] text-secondary my-1">rainy</span>
+<span class="font-label-md text-label-md text-primary font-bold">27°</span>
+<span class="font-label-sm text-label-sm text-primary mt-1">85%</span>
+</div>
+<!-- Hour 3 -->
+<div class="flex flex-col items-center bg-surface-container p-space-sm rounded-lg min-w-[64px] flex-shrink-0">
+<span class="font-label-sm text-label-sm text-outline">20:00</span>
+<span class="material-symbols-outlined text-[20px] text-secondary my-1">rainy_light</span>
+<span class="font-label-md text-label-md text-primary font-bold">26°</span>
+<span class="font-label-sm text-label-sm text-primary mt-1">45%</span>
+</div>
+<!-- Hour 4 -->
+<div class="flex flex-col items-center bg-surface-container-low p-space-sm rounded-lg min-w-[64px] flex-shrink-0">
+<span class="font-label-sm text-label-sm text-outline">21:00</span>
+<span class="material-symbols-outlined text-[20px] text-outline my-1">cloud</span>
+<span class="font-label-md text-label-md text-primary font-bold">26°</span>
+<span class="font-label-sm text-label-sm text-outline mt-1">20%</span>
+</div>
+<!-- Hour 5 -->
+<div class="flex flex-col items-center bg-surface-container-low p-space-sm rounded-lg min-w-[64px] flex-shrink-0">
+<span class="font-label-sm text-label-sm text-outline">22:00</span>
+<span class="material-symbols-outlined text-[20px] text-outline my-1">nights_stay</span>
+<span class="font-label-md text-label-md text-primary font-bold">25°</span>
+<span class="font-label-sm text-label-sm text-outline mt-1">10%</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ==================== MIDDLE COLUMN: PERSONA INTELLIGENCE & LIFESTYLE LENSES (4 COLS) ==================== -->
+<section class="lg:col-span-4 flex flex-col gap-space-lg min-w-0">
+<!-- Interactive Persona Filter Chips -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase text-outline tracking-wider font-semibold">Lifestyle &amp; Sector Lenses</span>
+<span class="font-label-sm text-label-sm text-secondary">Tailored Telemetry</span>
+</div>
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1" id="persona-chips-bar">
+<button class="px-space-md py-1 rounded-full bg-primary text-on-primary font-label-md text-label-md whitespace-nowrap shadow-sm">All Lenses</button>
+<button class="px-space-md py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md whitespace-nowrap">Health &amp; AQI</button>
+<button class="px-space-md py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md whitespace-nowrap">Commute</button>
+<button class="px-space-md py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md whitespace-nowrap">Fitness</button>
+<button class="px-space-md py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md whitespace-nowrap">Agromet</button>
+</div>
+</div>
+<!-- CPCB Air Quality Index & Biomet Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[20px] text-tertiary">air</span>
+<span class="font-headline-sm text-headline-sm text-primary">Air Quality &amp; Biomet (CPCB)</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">ITO Continuous Station</span>
+</div>
+<div class="flex items-center justify-between p-space-md bg-surface-container-low rounded-lg">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-outline">Current National AQI</span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-tertiary-container font-bold">168</span>
+<span class="font-label-md text-label-md text-tertiary-container font-semibold">MODERATE</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Prominent Pollutant: PM2.5</span>
+</div>
+<!-- Micro AQI Visual Donut Indicator (SVG under 2KB) -->
+<div class="relative w-16 h-16 flex items-center justify-center">
+<svg class="w-full h-full -rotate-90" viewbox="0 0 36 36">
+<circle class="text-surface-container" cx="18" cy="18" fill="none" r="14" stroke="currentColor" stroke-width="3.5"></circle>
+<circle class="text-on-tertiary-container" cx="18" cy="18" fill="none" r="14" stroke="currentColor" stroke-dasharray="88, 100" stroke-linecap="round" stroke-width="3.5"></circle>
+</svg>
+<span class="material-symbols-outlined text-[20px] absolute text-tertiary-container">file_copy</span>
+</div>
+</div>
+<!-- Biomet Breakdown Grid -->
+<div class="grid grid-cols-3 gap-space-xs">
+<div class="bg-surface-container-low rounded p-2 flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">PM2.5 Conc.</span>
+<span class="font-data-metric text-data-metric text-on-surface">84 <span class="text-label-sm font-normal text-secondary">µg/m³</span></span>
+<span class="font-label-sm text-label-sm text-tertiary">3.4x WHO Max</span>
+</div>
+<div class="bg-surface-container-low rounded p-2 flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">UV Index</span>
+<span class="font-data-metric text-data-metric text-on-surface">7.0 <span class="text-label-sm font-normal text-secondary">High</span></span>
+<span class="font-label-sm text-label-sm text-secondary">Sun screen req.</span>
+</div>
+<div class="bg-surface-container-low rounded p-2 flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Grass Pollen</span>
+<span class="font-data-metric text-data-metric text-tertiary">HIGH</span>
+<span class="font-label-sm text-label-sm text-secondary">Allergy alert</span>
+</div>
+</div>
+<!-- Medical Advisory Notice -->
+<div class="p-space-sm bg-surface-container rounded-lg flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0">medical_services</span>
+<p class="font-body-sm text-body-sm text-on-surface">
+<strong class="font-semibold text-primary">MoHFW Sensitive Cohort Advisory:</strong> Asthmatic commuters &amp; elderly residents should minimize unmasked exertion along high-density traffic rings between 18:00 and 21:00.
+          </p>
+</div>
+</div>
+<!-- Outdoor Fitness & Heat Index Window -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[20px] text-primary">directions_run</span>
+<span class="font-headline-sm text-headline-sm text-primary">Outdoor Fitness &amp; Heat Index</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold">Thermal Comfort</span>
+</div>
+<!-- Optimal Window Badge -->
+<div class="flex items-center justify-between bg-surface-container-low p-space-md rounded-lg">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-outline">Recommended Workout Window</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">Tomorrow • 05:30 AM – 07:15 AM</span>
+<span class="font-body-sm text-body-sm text-secondary">Temp 23°C • Humidity 64% • Calm Wind</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-headline-lg text-headline-lg text-primary font-bold">88<span class="text-data-metric text-secondary font-normal">/100</span></span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">PRIME SLOT</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="bg-surface-container-low p-space-sm rounded-lg flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">WBGT Index</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">26.4°C</span>
+<span class="font-label-sm text-label-sm text-secondary">Moderate heat stress risk</span>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Ephemeris</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">18:48 / 05:42</span>
+<span class="font-label-sm text-label-sm text-secondary">Sunset / Sunrise IST</span>
+</div>
+</div>
+</div>
+<!-- Commute & Highway Corridor Lens -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[20px] text-primary">traffic</span>
+<span class="font-headline-sm text-headline-sm text-primary">NCR Transit Corridors</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-medium">NHAI • Traffic Police Live</span>
+</div>
+<div class="space-y-space-xs">
+<!-- Route 1 -->
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface font-semibold">DND Flyway &amp; Ring Road</span>
+<span class="font-label-sm text-label-sm text-secondary">Wet pavement • Drainage Clear</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface font-label-sm text-label-sm">Normal Flow</span>
+</div>
+<!-- Route 2 -->
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface font-semibold">Gurgaon Expressway (NH-48)</span>
+<span class="font-label-sm text-label-sm text-tertiary">Approaching rain cell • Micro-fog</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">+18 min Delay</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ==================== RIGHT COLUMN: SYNOPTIC OUTLOOK & ACTION CENTER (4 COLS) ==================== -->
+<section class="lg:col-span-4 flex flex-col gap-space-lg min-w-0">
+<!-- 7-Day IMD Synoptic Outlook Table -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-outline font-semibold">National Weather Bulletin</span>
+<span class="font-headline-sm text-headline-sm text-primary">7-Day IMD Outlook</span>
+</div>
+<a class="p-1.5 rounded-lg text-primary hover:bg-surface-container transition-colors" href="#" title="Download IMD PDF">
+<span class="material-symbols-outlined text-[20px]">picture_as_pdf</span>
+</a>
+</div>
+<div class="flex flex-col gap-space-xs">
+<!-- Day 1: Today -->
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container">
+<div class="flex items-center gap-space-sm">
+<span class="w-3 h-3 rounded-full bg-yellow-500" title="Yellow Watch"></span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface font-semibold">Today (24 May)</span>
+<span class="font-label-sm text-label-sm text-secondary">Thunder squall</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-sm text-label-sm text-primary font-bold">75% Rain</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">35° / 24°</span>
+</div>
+</div>
+<!-- Day 2 -->
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-space-sm">
+<span class="w-3 h-3 rounded-full bg-yellow-500" title="Yellow Watch"></span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface">Sun (25 May)</span>
+<span class="font-label-sm text-label-sm text-outline">Partly cloudy w/ rain</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-sm text-label-sm text-primary font-bold">45% Rain</span>
+<span class="font-body-md text-body-md text-on-surface">36° / 25°</span>
+</div>
+</div>
+<!-- Day 3 -->
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-space-sm">
+<span class="w-3 h-3 rounded-full bg-green-500" title="Green Normal"></span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface">Mon (26 May)</span>
+<span class="font-label-sm text-label-sm text-outline">Clear sky, dry winds</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-sm text-label-sm text-outline">10% Rain</span>
+<span class="font-body-md text-body-md text-on-surface">38° / 26°</span>
+</div>
+</div>
+<!-- Day 4 -->
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-space-sm">
+<span class="w-3 h-3 rounded-full bg-green-500" title="Green Normal"></span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface">Tue (27 May)</span>
+<span class="font-label-sm text-label-sm text-outline">Mainly clear</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-sm text-label-sm text-outline">05% Rain</span>
+<span class="font-body-md text-body-md text-on-surface">39° / 27°</span>
+</div>
+</div>
+<!-- Day 5 -->
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-space-sm">
+<span class="w-3 h-3 rounded-full bg-orange-500" title="Orange Alert"></span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface font-medium">Wed (28 May)</span>
+<span class="font-label-sm text-label-sm text-tertiary">Heatwave Warning</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-sm text-label-sm text-outline">00% Rain</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold">43° / 29°</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs text-secondary font-label-sm text-label-sm">
+<span>Official NWP GFS Ensemble</span>
+<span class="font-semibold text-primary">Issued: 12:00 IST Today</span>
+</div>
+</div>
+<!-- Saved Micro-Locations Quick Switcher -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-primary">Pinned Stations</span>
+<button class="font-label-md text-label-md text-primary flex items-center gap-1 hover:underline">
+<span class="material-symbols-outlined text-[16px]">add_location</span>
+<span>Add Station</span>
+</button>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Station 1 Active -->
+<div class="p-space-sm rounded-lg bg-primary text-on-primary flex flex-col cursor-pointer">
+<span class="font-label-sm text-label-sm text-secondary-fixed">Safdarjung (Active)</span>
+<span class="font-headline-sm text-headline-sm font-bold">31°C</span>
+<span class="font-label-sm text-label-sm text-primary-fixed mt-1">Convective Watch</span>
+</div>
+<!-- Station 2 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface flex flex-col cursor-pointer transition-colors">
+<span class="font-label-sm text-label-sm text-outline">Cyber Hub Gurgaon</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">32.5°C</span>
+<span class="font-label-sm text-label-sm text-secondary mt-1">Gusts 32 km/h</span>
+</div>
+<!-- Station 3 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface flex flex-col cursor-pointer transition-colors">
+<span class="font-label-sm text-label-sm text-outline">Civil Lines (North)</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">30.8°C</span>
+<span class="font-label-sm text-label-sm text-secondary mt-1">Cloudy • 62% RH</span>
+</div>
+<!-- Station 4 (Agromet) -->
+<div class="p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface flex flex-col cursor-pointer transition-colors">
+<span class="font-label-sm text-label-sm text-outline">Karnal Research Farm</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">29.4°C</span>
+<span class="font-label-sm text-label-sm text-primary mt-1">Agromet Advisory</span>
+</div>
+</div>
+</div>
+<!-- Telemetry Sync Engine Widget (.NET MAUI / SQLite Architecture) -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">sync</span>
+<span class="font-label-md text-label-md text-primary uppercase font-bold tracking-wider">Sync &amp; Offline Telemetry Engine</span>
+</div>
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex flex-col gap-space-xs">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">SQLite Vector Cache:</span>
+<span class="text-on-surface font-semibold">45.2 MB (Up to date)</span>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Background Periodic Sync:</span>
+<span class="text-on-surface font-semibold">Every 15 min • Next in 4m</span>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Low-Bandwidth Satellite Link:</span>
+<span class="text-primary font-bold">READY (HAM / DMR Fallback)</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs">
+<button class="px-space-md py-1 rounded bg-surface-container hover:bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold transition-colors">
+            Force Manual Refresh
+          </button>
+<span class="font-label-sm text-label-sm text-outline">Rev: 2025.05.2-MoES</span>
+</div>
+</div>
+</section>
+</div>
+</div>
+<!-- Micro-Interactions Script for persona chips and synoptic drawer -->
+<script>
+  // Collapsible synoptic bulletin drawer
+  const bulletinBtn = document.getElementById('toggle-bulletin-btn');
+  const bulletinDrawer = document.getElementById('synoptic-bulletin-drawer');
+  const bulletinChevron = document.getElementById('bulletin-chevron');
+
+  if (bulletinBtn && bulletinDrawer && bulletinChevron) {
+    bulletinBtn.addEventListener('click', () => {
+      const isHidden = bulletinDrawer.classList.contains('hidden');
+      if (isHidden) {
+        bulletinDrawer.classList.remove('hidden');
+        bulletinChevron.style.transform = 'rotate(180deg)';
+      } else {
+        bulletinDrawer.classList.add('hidden');
+        bulletinChevron.style.transform = 'rotate(0deg)';
+      }
+    });
+  }
+
+  // Persona chips active toggling
+  const chipsContainer = document.getElementById('persona-chips-bar');
+  if (chipsContainer) {
+    const buttons = chipsContainer.querySelectorAll('button');
+    buttons.forEach(button => {
+      button.addEventListener('click', () => {
+        buttons.forEach(b => {
+          b.className = 'px-space-md py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md whitespace-nowrap transition-colors';
+        });
+        button.className = 'px-space-md py-1 rounded-full bg-primary text-on-primary font-label-md text-label-md whitespace-nowrap shadow-sm transition-colors';
+      });
+    });
+  }
+</script></main></div></body></html>

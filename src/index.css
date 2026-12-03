@@ -1,0 +1,182 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface-container-lowest: #ffffff;
+  --color-background: #f9f9ff;
+  --color-on-tertiary: #ffffff;
+  --color-inverse-on-surface: #ecf1ff;
+  --color-on-tertiary-container: #ff7c48;
+  --color-primary-fixed: #d0e4ff;
+  --color-surface: #f9f9ff;
+  --color-on-primary-container: #7fa6d0;
+  --color-on-primary: #ffffff;
+  --color-on-background: #111c2d;
+  --color-outline-variant: #c2c7cf;
+  --color-on-tertiary-fixed-variant: #802a00;
+  --color-error: #ba1a1a;
+  --color-surface-bright: #f9f9ff;
+  --color-primary-fixed-dim: #a3caf6;
+  --color-secondary-fixed: #d6e3ff;
+  --color-secondary-fixed-dim: #b1c8ee;
+  --color-outline: #73777f;
+  --color-secondary: #495f81;
+  --color-surface-container: #e7eeff;
+  --color-on-secondary: #ffffff;
+  --color-primary: #002541;
+  --color-secondary-container: #c2d8ff;
+  --color-on-primary-fixed: #001d35;
+  --color-surface-container-highest: #d8e3fb;
+  --color-on-surface: #111c2d;
+  --color-on-primary-fixed-variant: #1f496f;
+  --color-on-tertiary-fixed: #380d00;
+  --color-inverse-primary: #a3caf6;
+  --color-on-secondary-fixed-variant: #314868;
+  --color-on-secondary-fixed: #011c3a;
+  --color-surface-variant: #d8e3fb;
+  --color-surface-container-high: #dee8ff;
+  --color-tertiary-fixed: #ffdbcf;
+  --color-on-error: #ffffff;
+  --color-inverse-surface: #263143;
+  --color-on-surface-variant: #42474e;
+  --color-tertiary: #451200;
+  --color-surface-dim: #cfdaf2;
+  --color-on-secondary-container: #485e7f;
+  --color-tertiary-fixed-dim: #ffb59a;
+  --color-tertiary-container: #692000;
+  --color-on-error-container: #93000a;
+  --color-primary-container: #0b3b60;
+  --color-surface-tint: #3a6188;
+  --color-surface-container-low: #f0f3ff;
+  --color-error-container: #ffdad6;
+
+  --spacing-space-xs: 0.25rem;
+  --spacing-space-sm: 0.5rem;
+  --spacing-space-md: 0.75rem;
+  --spacing-space-lg: 1.25rem;
+  --spacing-space-xl: 2rem;
+
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Public Sans", system-ui, sans-serif;
+  --font-mono-data: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-background);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+    overscroll-behavior: none;
+  }
+}
+
+.font-display-weather {
+  font-family: var(--font-display);
+  font-size: 56px;
+  line-height: 60px;
+  letter-spacing: -0.03em;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.font-headline-lg {
+  font-family: var(--font-display);
+  font-size: 32px;
+  line-height: 38px;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+.font-headline-md {
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 600;
+}
+
+.font-headline-sm {
+  font-family: var(--font-display);
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 600;
+}
+
+.font-data-metric {
+  font-family: var(--font-body);
+  font-size: 20px;
+  line-height: 24px;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.font-body-lg {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+}
+
+.font-body-md {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+}
+
+.font-body-sm {
+  font-family: var(--font-body);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+}
+
+.font-label-md {
+  font-family: var(--font-body);
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.03em;
+  font-weight: 600;
+}
+
+.font-label-sm {
+  font-family: var(--font-body);
+  font-size: 10px;
+  line-height: 14px;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+    "FILL" 0,
+    "wght" 400,
+    "GRAD" 0,
+    "opsz" 24;
+  user-select: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

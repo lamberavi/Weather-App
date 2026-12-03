@@ -1,0 +1,6 @@
+{
+  "name": "Mausam Hub",
+  "description": "MoES & IMD Executive Meteorological Telemetry, Doppler Radar, CPCB Air Quality, INCOIS Marine, and Agromet Portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
