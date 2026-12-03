@@ -1,0 +1,13 @@
+
+services:
+  - type: web
+    name: mausam
+    runtime: docker
+    plan: free
+    repo: https://github.com/lamberavi/Weather-App
+    branch: main
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
